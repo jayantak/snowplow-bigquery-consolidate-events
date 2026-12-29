@@ -1,0 +1,4 @@
+[
+  {"event_id": "e1", "collector_tstamp": "2020-03-01 10:00:00+00:00", "contexts_com_acme_user_1": [{"id": "u1", "plan": null}, {"id": "u2", "plan": null}, {"id": "u3", "plan": null}]},
+  {"event_id": "e2", "collector_tstamp": "2020-04-01 10:00:00+00:00", "contexts_com_acme_user_1": [{"id": "u4", "plan": "pro"}]}
+]

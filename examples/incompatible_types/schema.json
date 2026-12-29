@@ -1,0 +1,11 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "contexts_com_acme_user_1_0_0", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "extra", "type": "STRING", "mode": "NULLABLE"}
+  ]},
+  {"name": "contexts_com_acme_user_1_0_1_recovered_9999999", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "extra", "type": "RECORD", "mode": "NULLABLE", "fields": [
+          {"name": "kind", "type": "STRING", "mode": "NULLABLE"}
+      ]}
+  ]}
+]

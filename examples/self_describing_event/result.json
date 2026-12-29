@@ -1,0 +1,5 @@
+[
+  {"event_id": "e1", "unstruct_event_com_acme_click_1": {"x": 1, "y": null}},
+  {"event_id": "e2", "unstruct_event_com_acme_click_1": {"x": 2, "y": 3}},
+  {"event_id": "e3", "unstruct_event_com_acme_click_1": null}
+]

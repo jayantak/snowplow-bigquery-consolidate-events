@@ -1,0 +1,4 @@
+[
+  {"event_id": "e1", "contexts_com_acme_user_1": [{"extra": "text"}, {"extra": null}]},
+  {"event_id": "e2", "contexts_com_acme_user_1": [{"extra": {"kind": "object"}}]}
+]
