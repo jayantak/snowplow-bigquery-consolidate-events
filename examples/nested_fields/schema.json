@@ -1,0 +1,17 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "contexts_com_acme_user_1_0_0", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "address", "type": "RECORD", "mode": "NULLABLE", "fields": [
+          {"name": "city", "type": "STRING", "mode": "NULLABLE"}
+      ]}
+  ]},
+  {"name": "contexts_com_acme_user_1_0_1", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "address", "type": "RECORD", "mode": "NULLABLE", "fields": [
+          {"name": "city", "type": "STRING", "mode": "NULLABLE"},
+          {"name": "postcode", "type": "STRING", "mode": "NULLABLE"}
+      ]},
+      {"name": "devices", "type": "RECORD", "mode": "REPEATED", "fields": [
+          {"name": "model", "type": "STRING", "mode": "NULLABLE"}
+      ]}
+  ]}
+]

@@ -1,0 +1,11 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "collector_tstamp", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "contexts_com_acme_user_1_0_0", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "id", "type": "STRING", "mode": "NULLABLE"}
+  ]},
+  {"name": "contexts_com_acme_user_1_0_1", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "id", "type": "STRING", "mode": "NULLABLE"},
+      {"name": "plan", "type": "STRING", "mode": "NULLABLE"}
+  ]}
+]

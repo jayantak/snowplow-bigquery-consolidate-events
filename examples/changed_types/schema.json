@@ -1,0 +1,14 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "contexts_com_acme_user_1_0_0", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "id", "type": "INTEGER", "mode": "NULLABLE"},
+      {"name": "score", "type": "INTEGER", "mode": "NULLABLE"},
+      {"name": "tags", "type": "INTEGER", "mode": "REPEATED"}
+  ]},
+  {"name": "contexts_com_acme_user_1_0_1", "type": "RECORD", "mode": "REPEATED", "fields": [
+      {"name": "id", "type": "STRING", "mode": "NULLABLE"},
+      {"name": "score", "type": "FLOAT", "mode": "NULLABLE"},
+      {"name": "tags", "type": "STRING", "mode": "REPEATED"},
+      {"name": "order", "type": "BOOLEAN", "mode": "NULLABLE"}
+  ]}
+]

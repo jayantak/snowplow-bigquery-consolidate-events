@@ -1,0 +1,4 @@
+[
+  {"event_id": "e1", "contexts_com_acme_user_1": [{"address": {"city": "Oslo", "postcode": null}, "devices": []}, {"address": null, "devices": []}]},
+  {"event_id": "e2", "contexts_com_acme_user_1": [{"address": {"city": "Rome", "postcode": "00100"}, "devices": [{"model": "phone"}, {"model": "tablet"}]}]}
+]

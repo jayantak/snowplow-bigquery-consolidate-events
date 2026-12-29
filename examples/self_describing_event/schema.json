@@ -1,0 +1,10 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "unstruct_event_com_acme_click_1_0_0", "type": "RECORD", "mode": "NULLABLE", "fields": [
+      {"name": "x", "type": "INTEGER", "mode": "NULLABLE"}
+  ]},
+  {"name": "unstruct_event_com_acme_click_1_0_1", "type": "RECORD", "mode": "NULLABLE", "fields": [
+      {"name": "x", "type": "INTEGER", "mode": "NULLABLE"},
+      {"name": "y", "type": "INTEGER", "mode": "NULLABLE"}
+  ]}
+]
